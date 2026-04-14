@@ -1,0 +1,16 @@
+{
+  "name": "auriculares",
+  "version": "1.0.0",
+  "description": "api auriculares mongodb",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.0.0"
+  }
+}
